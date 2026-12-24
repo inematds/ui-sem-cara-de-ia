@@ -24,6 +24,32 @@ Check each warning in the code and tell me in simple English which ones are real
 alarms, and where it makes sense to start. Don’t change any project files before I say yes.
 ```
 
+## How much it costs
+
+The guide, the kit, and the checker are free, with no charge per use. To fix the screens, you use the Claude Code or Codex you already have, and that uses up your plan's limit. Check the price on the official site.
+
+- **🧠 AI:** Reviews the alerts in the code and fixes the screens after you say yes. It can also create screens with the ready-made requests. Uses up your plan's limit.
+- **⚙️ Software, no AI:** The Python checker reads the project, lists the alerts, and writes the fix request. It runs on your computer, without using any AI.
+
+## What’s in the kit
+
+This kit helps you find what makes your website or app look automatic or hard to use, and bring your AI a ready-made fix request. Here’s what you get:
+
+**The main parts**
+
+- **[Interface checker](kit/checar_ui.py)**: reads the code of your screens and points out signs of an out-of-the-box look, usability problems, and too many effects, with file and line.
+- **[Fix request](kit/checar_ui.py)**: turns the checker's alerts into a text for your AI, telling it to verify each item before changing anything.
+- **[Ready-made requests (in Portuguese)](kit/PEDIDOS.md)**: provides texts to paste into your AI: give the brand an identity, use ready-made components, and keep a single highlight per page.
+- **[Skill for Claude Code (in Portuguese)](kit/skill/ui-sem-cara-de-ia/SKILL.md)**: guides the AI, with fixed instructions, to choose ready-made components, respect the brand, and test the screen before finishing.
+- **[Library list](kit/bibliotecas.json)**: gathers 11 sources of ready-made components for screens, with the purpose, the website, and what is known about the license of each one.
+
+**What comes with it**
+
+- **[Before and after example](exemplo)**: shows the code of the same sign-up form in two versions: one produces 8 alerts and the other, none.
+- **[Count across multiple projects](kit/medir_pastas.py)**: adds up the alerts from the React with Tailwind projects (tools for building screens) in a folder, without showing names.
+- **[Checker tests](kit/testes/run.py)**: verifies, without using the internet, whether the checker flags what it should and ignores what it should not in the expected cases.
+- **[Sources and measurements (in Portuguese)](FATOS.md)**: gathers the sources consulted and the measurements taken for the kit.
+
 ---
 
 ## Technical installation

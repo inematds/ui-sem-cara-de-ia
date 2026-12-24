@@ -24,6 +24,32 @@ Confira cada alerta no código e me diga, em português simples, quais são reai
 e por onde vale começar. Não mude nenhum arquivo do projeto antes do meu sim.
 ```
 
+## Quanto custa
+
+O guia, o kit e o verificador são gratuitos, sem cobrança por uso. Para corrigir as telas, você usa o Claude Code ou o Codex que já tem, e isso gasta o limite do seu plano. Confira o preço no site oficial.
+
+- **🧠 IA:** Confere os alertas no código e corrige as telas depois do seu sim. Também pode criar telas com os pedidos prontos. Gasta o limite do seu plano.
+- **⚙️ Programa, sem IA:** O verificador em Python lê o projeto, lista os alertas e escreve o pedido de correção. Roda no seu computador, sem gastar IA.
+
+## O que vem no kit
+
+Este kit serve para você achar o que deixa seu site ou aplicativo com cara de automático ou difícil de usar, e levar à sua IA um pedido de correção pronto. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Verificador de interface](kit/checar_ui.py)**: lê o código das telas e aponta sinais de visual de fábrica, falhas de uso e excesso de efeitos, com arquivo e linha.
+- **[Pedido de correção](kit/checar_ui.py)**: transforma os alertas do verificador em um texto para a sua IA, que manda conferir cada item antes de mudar.
+- **[Pedidos prontos](kit/PEDIDOS.md)**: traz textos para colar na IA: dar identidade à marca, usar peças prontas e manter um só destaque por página.
+- **[Skill para o Claude Code](kit/skill/ui-sem-cara-de-ia/SKILL.md)**: orienta a IA, com instruções fixas, a escolher peças prontas, respeitar a marca e testar a tela antes de terminar.
+- **[Lista de bibliotecas](kit/bibliotecas.json)**: reúne 11 fontes de peças prontas para telas, com a função, o site e o que se sabe da licença de cada uma.
+
+**O que vem junto**
+
+- **[Exemplo antes e depois](exemplo)**: mostra o código do mesmo cadastro em duas versões: uma gera 8 alertas e a outra, nenhum.
+- **[Contagem de vários projetos](kit/medir_pastas.py)**: soma os alertas dos projetos React com Tailwind (ferramentas de telas) de uma pasta, sem mostrar nomes.
+- **[Testes do verificador](kit/testes/run.py)**: confere, sem usar internet, se o verificador acusa o que deve e ignora o que não deve nos casos previstos.
+- **[Fontes e medições](FATOS.md)**: reúne as fontes consultadas e as medições feitas para o kit.
+
 ---
 
 ## Instalação técnica

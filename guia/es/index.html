@@ -150,7 +150,7 @@
   .tblwrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--card)}
   @media(max-width:600px){.tbl thead{display:none} .tbl tr{display:block;border-bottom:1px solid var(--line);padding:6px 0} .tbl tr:last-child{border-bottom:none} .tbl td{display:block;border:none;padding:4px 14px}}
   section[id]{scroll-margin-top:96px}
-</style>
+/* lista do kit (D41) */.duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}@media(max-width:820px){.duas{grid-template-columns:1fr}}.bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}.lista{list-style:none;margin:0;padding:0}.lista li{padding:12px 0;border-top:1px solid var(--line)}.lista li:first-child{border-top:none}.lista strong{font-weight:600;display:block}.lista span{color:var(--mut);font-size:.97rem}</style>
 </head>
 <body>
 
@@ -193,7 +193,7 @@
 
 <main>
 <section id="resumo" class="resumo"><div class="wrap">
-  <span class="chip">En pocas palabras</span>
+  <span class="kicker chip">Para qué sirve este kit</span>
   <p><strong>UI sin cara de IA es un verificador gratis para sitios y aplicaciones hechos con IA.</strong> Lee el proyecto, señala lo que parece automático o falla al usarlo y prepara el texto para corregirlo y pegarlo en Claude Code o Codex. Es para quienes crean con estas herramientas, aunque no sean especialistas en diseño. No cambia ningún archivo: tu IA hace las correcciones después de que le des el sí.</p>
   <figure style="margin:22px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img style="display:block;width:100%;height:auto" src="../assets/banner-grade-es.jpg" alt="UI sin cara de IA: el problema, tu día, el verificador, el pedido listo, la prueba y cómo empezar"></figure>
 </div></section>
@@ -251,6 +251,53 @@
     <li>Que no haya alertas no significa que el diseño sea bueno. La última palabra es tuya, con la pantalla abierta.</li>
     <li>No mide las ventas ni la satisfacción de quienes usan el sistema.</li>
   </ul></div>
+</div></section>
+
+<section id="custos"><style>#custos .cu-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:24px}#custos .cu-c{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;min-width:0}#custos .cu-c h3{margin:0 0 8px;font-size:1.05rem}#custos .cu-c p{margin:0;color:var(--mut)}#custos .cu-t{margin-top:24px;border:1px solid var(--line);border-radius:14px;overflow:hidden}#custos table{width:100%;min-width:0;border-collapse:collapse;margin:0}#custos th,#custos td{text-align:left;vertical-align:top;padding:12px 14px;border:0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}#custos tr:last-child td{border-bottom:0}#custos td:nth-child(n+3){color:var(--mut)}#custos .cu-n{margin-top:16px;color:var(--mut)}@media(max-width:640px){#custos tr:first-child{display:none}#custos tr{display:block;padding:12px 14px;border-bottom:1px solid var(--line)}#custos tr:last-child{border-bottom:0}#custos td{display:block;padding:2px 0;border:0}#custos td:first-child{font-weight:700}#custos td:nth-child(n+3)::before{content:attr(data-l) ': ';font-weight:600}}#custos code{display:inline-block;max-width:100%;overflow-wrap:anywhere}</style><div class="wrap">
+<span class="kicker chip">Cuánto cuesta</span>
+<h2>Qué es gratis y qué gasta IA</h2>
+<p class="sub">La guía, el kit y el verificador son gratis, sin cobro por uso. Para corregir las pantallas, usas el Claude Code o el Codex que ya tienes, y eso gasta el límite de tu plan. Revisa el precio en el sitio oficial.</p>
+<div class="cu-g">
+<div class="cu-c"><h3>🧠 IA</h3><p>Revisa las alertas en el código y corrige las pantallas después de que le des el sí. También puede crear pantallas con las solicitudes listas. Gasta el límite de tu plan.</p></div>
+<div class="cu-c"><h3>⚙️ Programa, sin IA</h3><p>El verificador en Python lee el proyecto, enumera las alertas y escribe la solicitud de corrección. Corre en tu computadora, sin gastar IA.</p></div>
+</div>
+<div class="cu-t"><table>
+<tr><th>Etapa</th><th>Quién lo hace</th><th>Qué gasta</th><th>Dónde se cambia el modelo</th></tr>
+<tr><td data-l="Etapa">Probar el kit en tu computadora</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Verificar el proyecto y enumerar las alertas</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Generar la solicitud de corrección</td><td data-l="Quién lo hace">⚙️ programa</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+<tr><td data-l="Etapa">Revisar las alertas y corregir las pantallas</td><td data-l="Quién lo hace">🧠 tu IA</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Crear pantallas con las solicitudes listas o la skill (opcional)</td><td data-l="Quién lo hace">🧠 tu IA</td><td data-l="Qué gasta">límite de tu plan</td><td data-l="Dónde se cambia el modelo">el modelo de la sesión abierta</td></tr>
+<tr><td data-l="Etapa">Mirar la pantalla en el celular y solo con el teclado</td><td data-l="Quién lo hace">🙋 tú</td><td data-l="Qué gasta">nada</td><td data-l="Dónde se cambia el modelo">no usa modelo</td></tr>
+</table></div>
+<p class="cu-n">Un proyecto grande o con muchas alertas gasta más del plan, y algunas bibliotecas opcionales mencionadas en el kit tienen una parte de pago: revisa el sitio de cada una.</p>
+</div></section>
+
+<section id="kit"><div class="wrap">
+<span class="kicker chip">Qué incluye el kit</span>
+<h2>Todo lo que recibes, en una lista</h2>
+<p class="sub">Este kit te ayuda a encontrar lo que hace que tu sitio o aplicación parezca automático o sea difícil de usar, y a llevarle a tu IA un pedido de corrección listo. Para eso, recibes todo lo que está en la lista de abajo. Es gratis y queda en una carpeta separada de tu proyecto; el verificador necesita Python 3.9 o más reciente.</p>
+<div class="duas">
+<div class="bloco">
+<h3>Las piezas principales</h3>
+<ul class="lista sim">
+<li><div><strong>Verificador de interfaz</strong><span>lee el código de las pantallas y señala indicios de diseño de fábrica, fallas de uso y exceso de efectos, con archivo y línea.</span></div></li>
+<li><div><strong>Pedido de corrección</strong><span>convierte las alertas del verificador en un texto para tu IA, que le indica revisar cada punto antes de cambiar algo.</span></div></li>
+<li><div><strong>Pedidos listos (en portugués)</strong><span>trae textos para pegar en la IA: darle identidad a la marca, usar piezas listas y mantener un solo elemento destacado por página.</span></div></li>
+<li><div><strong>Skill para Claude Code (en portugués)</strong><span>guía a la IA, con instrucciones fijas, para elegir piezas listas, respetar la marca y probar la pantalla antes de terminar.</span></div></li>
+<li><div><strong>Lista de bibliotecas</strong><span>reúne 11 fuentes de piezas listas para pantallas, con la función, el sitio y lo que se sabe de la licencia de cada una.</span></div></li>
+</ul>
+</div>
+<div class="bloco">
+<h3>Lo que viene incluido</h3>
+<ul class="lista sim">
+<li><div><strong>Ejemplo antes y después</strong><span>muestra el código del mismo registro en dos versiones: una genera 8 alertas y la otra, ninguna.</span></div></li>
+<li><div><strong>Conteo de varios proyectos</strong><span>suma las alertas de los proyectos React con Tailwind (herramientas para pantallas) de una carpeta, sin mostrar nombres.</span></div></li>
+<li><div><strong>Pruebas del verificador</strong><span>comprueba, sin usar internet, si el verificador detecta lo que debe e ignora lo que no debe en los casos previstos.</span></div></li>
+<li><div><strong>Fuentes y mediciones (en portugués)</strong><span>reúne las fuentes consultadas y las mediciones hechas para el kit.</span></div></li>
+</ul>
+</div>
+</div>
 </div></section>
 
 <section id="comecar"><div class="wrap">

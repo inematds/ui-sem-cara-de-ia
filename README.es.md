@@ -24,6 +24,32 @@ Revisa cada alerta en el código y dime, en español latinoamericano sencillo, c
 y por dónde conviene empezar. No cambies ningún archivo del proyecto antes de que te dé el visto bueno.
 ```
 
+## Cuánto cuesta
+
+La guía, el kit y el verificador son gratis, sin cobro por uso. Para corregir las pantallas, usas el Claude Code o el Codex que ya tienes, y eso gasta el límite de tu plan. Revisa el precio en el sitio oficial.
+
+- **🧠 IA:** Revisa las alertas en el código y corrige las pantallas después de que le des el sí. También puede crear pantallas con las solicitudes listas. Gasta el límite de tu plan.
+- **⚙️ Programa, sin IA:** El verificador en Python lee el proyecto, enumera las alertas y escribe la solicitud de corrección. Corre en tu computadora, sin gastar IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a encontrar lo que hace que tu sitio o aplicación parezca automático o sea difícil de usar, y a llevarle a tu IA un pedido de corrección listo. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Verificador de interfaz](kit/checar_ui.py)**: lee el código de las pantallas y señala indicios de diseño de fábrica, fallas de uso y exceso de efectos, con archivo y línea.
+- **[Pedido de corrección](kit/checar_ui.py)**: convierte las alertas del verificador en un texto para tu IA, que le indica revisar cada punto antes de cambiar algo.
+- **[Pedidos listos (en portugués)](kit/PEDIDOS.md)**: trae textos para pegar en la IA: darle identidad a la marca, usar piezas listas y mantener un solo elemento destacado por página.
+- **[Skill para Claude Code (en portugués)](kit/skill/ui-sem-cara-de-ia/SKILL.md)**: guía a la IA, con instrucciones fijas, para elegir piezas listas, respetar la marca y probar la pantalla antes de terminar.
+- **[Lista de bibliotecas](kit/bibliotecas.json)**: reúne 11 fuentes de piezas listas para pantallas, con la función, el sitio y lo que se sabe de la licencia de cada una.
+
+**Lo que viene incluido**
+
+- **[Ejemplo antes y después](exemplo)**: muestra el código del mismo registro en dos versiones: una genera 8 alertas y la otra, ninguna.
+- **[Conteo de varios proyectos](kit/medir_pastas.py)**: suma las alertas de los proyectos React con Tailwind (herramientas para pantallas) de una carpeta, sin mostrar nombres.
+- **[Pruebas del verificador](kit/testes/run.py)**: comprueba, sin usar internet, si el verificador detecta lo que debe e ignora lo que no debe en los casos previstos.
+- **[Fuentes y mediciones (en portugués)](FATOS.md)**: reúne las fuentes consultadas y las mediciones hechas para el kit.
+
 ---
 
 ## Instalación técnica
